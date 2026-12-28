@@ -25,11 +25,11 @@
 
 ### 🚀 Highlighted Repositories | Repositorios Destacados
 
-- **[banco-alimentos-dispatch](https://github.com/tu-usuario/banco-alimentos-dispatch)**
+- **[banco-alimentos-dispatch](https://github.com/JoniByM/banco-alimentos-dispatch)**
   - **EN:** End-to-end food bank dispatch optimizer built with Python (OOP), SQLite & Power BI using FEFO logic, social priority, and vehicle capacity constraints.
   - **ES:** Optimizador de despachos para banco de alimentos con Python (POO), SQLite y Power BI bajo lógica FEFO, prioridad social y restricciones de capacidad.
 
-- **[data-ops-cheatsheet](https://github.com/tu-usuario/data-ops-cheatsheet)**
+- **[data-ops-cheatsheet](https://github.com/JoniByM/data-ops-cheatsheet)**
   - **EN:** Bilingual quick-reference guide covering Python (`pandas`, `scikit-learn`, `scipy`, OOP), SQL (DDL, `JOIN`s, CTEs), Power BI, Git & DMAIC for business analytics.
   - **ES:** Guía rápida bilingüe de Python, SQL, Power BI, Git, ML, SciPy, POO y mejora continua para analítica de negocio.
 
