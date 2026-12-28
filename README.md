@@ -15,5 +15,5 @@ I combine **Industrial Engineering** and **Data Analytics** to turn messy operat
 - **[data-ops-cheatsheet](https://github.com/JoniByM/data-ops-cheatsheet):** Bilingual (EN/ES) quick-reference guide covering SQL, pandas, Power BI, ML, SciPy, and OOP for business analytics.
 
 ### 📫 Connect with Me
-- **LinkedIn:** [linkedin.com/in/tu-perfil](https://linkedin.com/in/jonatan-nicolás-marmolejo-lopez-722162327/)
+- **LinkedIn:** [linkedin.com/in/jonatan-nicolás-marmolejo-lopez-722162327/](https://linkedin.com/in/jonatan-nicolás-marmolejo-lopez-722162327/)
 - **Email:** jonatannmarmolejo@gmail.com
