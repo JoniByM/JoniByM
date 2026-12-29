@@ -1,4 +1,4 @@
-# Hi, I'm Jonatan Marmolejo 👋
+# Hi, I'm Nicolas Marmolejo 👋
 
 **Industrial Engineering Student | Data & Operations Analyst | Continuous Improvement (DMAIC)**  
 *Estudiante de Ingeniería Industrial | Analista de Datos y Operaciones | Mejora Continua (DMAIC)*
